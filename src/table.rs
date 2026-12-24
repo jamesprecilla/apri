@@ -190,12 +190,12 @@ impl Screen for Table {
         // Columns that start inside the window; the last may be cut
         let mut shown = vec![];
         let mut x = 0;
-        for col in place.left..place.widths.len() {
+        for (col, wide) in place.widths.iter().enumerate().skip(place.left) {
             if x >= room {
                 break;
             }
-            shown.push((col, place.widths[col].min(room - x)));
-            x += place.widths[col] + 2;
+            shown.push((col, (*wide).min(room - x)));
+            x += wide + 2;
         }
         let mut out = format!("\x1b[H\x1b[0m\x1b[1m{}{}", t.shade.back(), " ".repeat(margin));
         for &(col, wide) in &shown {
