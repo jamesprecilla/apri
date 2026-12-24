@@ -1,0 +1,376 @@
+ID,Name,City,Joined,Spent,Note
+1,"Ben ""Benny"" Okafor",Lagos,2025-06-12,37.35,"call back
+on Monday"
+2,Chloé Durand,Lyon,2025-11-23,74.70,"pays late, but pays"
+3,Dmitri Volkov,Riga,2025-04-06,112.05,
+4,Emi Tanaka,大阪,2025-09-17,149.40,
+5,Farah Aziz,Tunis,2025-02-28,186.75,"call back
+on Monday"
+6,Ada Moreno,Lisbon,2025-07-11,224.10,"pays late, but pays"
+7,"Ben ""Benny"" Okafor",Lagos,2025-12-22,261.45,
+8,Chloé Durand,Lyon,2025-05-05,298.80,
+9,Dmitri Volkov,Riga,2025-10-16,336.15,"call back
+on Monday"
+10,Emi Tanaka,大阪,2025-03-27,373.50,"pays late, but pays"
+11,Farah Aziz,Tunis,2025-08-10,410.85,
+12,Ada Moreno,Lisbon,2025-01-21,448.20,
+13,"Ben ""Benny"" Okafor",Lagos,2025-06-04,485.55,"call back
+on Monday"
+14,Chloé Durand,Lyon,2025-11-15,522.90,"pays late, but pays"
+15,Dmitri Volkov,Riga,2025-04-26,560.25,
+16,Emi Tanaka,大阪,2025-09-09,597.60,
+17,Farah Aziz,Tunis,2025-02-20,634.95,"call back
+on Monday"
+18,Ada Moreno,Lisbon,2025-07-03,672.30,"pays late, but pays"
+19,"Ben ""Benny"" Okafor",Lagos,2025-12-14,709.65,
+20,Chloé Durand,Lyon,2025-05-25,747.00,
+21,Dmitri Volkov,Riga,2025-10-08,784.35,"call back
+on Monday"
+22,Emi Tanaka,大阪,2025-03-19,821.70,"pays late, but pays"
+23,Farah Aziz,Tunis,2025-08-02,859.05,
+24,Ada Moreno,Lisbon,2025-01-13,896.40,
+25,"Ben ""Benny"" Okafor",Lagos,2025-06-24,33.75,"call back
+on Monday"
+26,Chloé Durand,Lyon,2025-11-07,71.10,"pays late, but pays"
+27,Dmitri Volkov,Riga,2025-04-18,108.45,
+28,Emi Tanaka,大阪,2025-09-01,145.80,
+29,Farah Aziz,Tunis,2025-02-12,183.15,"call back
+on Monday"
+30,Ada Moreno,Lisbon,2025-07-23,220.50,"pays late, but pays"
+31,"Ben ""Benny"" Okafor",Lagos,2025-12-06,257.85,
+32,Chloé Durand,Lyon,2025-05-17,295.20,
+33,Dmitri Volkov,Riga,2025-10-28,332.55,"call back
+on Monday"
+34,Emi Tanaka,大阪,2025-03-11,369.90,"pays late, but pays"
+35,Farah Aziz,Tunis,2025-08-22,407.25,
+36,Ada Moreno,Lisbon,2025-01-05,444.60,
+37,"Ben ""Benny"" Okafor",Lagos,2025-06-16,481.95,"call back
+on Monday"
+38,Chloé Durand,Lyon,2025-11-27,519.30,"pays late, but pays"
+39,Dmitri Volkov,Riga,2025-04-10,556.65,
+40,Emi Tanaka,大阪,2025-09-21,594.00,
+41,Farah Aziz,Tunis,2025-02-04,631.35,"call back
+on Monday"
+42,Ada Moreno,Lisbon,2025-07-15,668.70,"pays late, but pays"
+43,"Ben ""Benny"" Okafor",Lagos,2025-12-26,706.05,
+44,Chloé Durand,Lyon,2025-05-09,743.40,
+45,Dmitri Volkov,Riga,2025-10-20,780.75,"call back
+on Monday"
+46,Emi Tanaka,大阪,2025-03-03,818.10,"pays late, but pays"
+47,Farah Aziz,Tunis,2025-08-14,855.45,
+48,Ada Moreno,Lisbon,2025-01-25,892.80,
+49,"Ben ""Benny"" Okafor",Lagos,2025-06-08,30.15,"call back
+on Monday"
+50,Chloé Durand,Lyon,2025-11-19,67.50,"pays late, but pays"
+51,Dmitri Volkov,Riga,2025-04-02,104.85,
+52,Emi Tanaka,大阪,2025-09-13,142.20,
+53,Farah Aziz,Tunis,2025-02-24,179.55,"call back
+on Monday"
+54,Ada Moreno,Lisbon,2025-07-07,216.90,"pays late, but pays"
+55,"Ben ""Benny"" Okafor",Lagos,2025-12-18,254.25,
+56,Chloé Durand,Lyon,2025-05-01,291.60,
+57,Dmitri Volkov,Riga,2025-10-12,328.95,"call back
+on Monday"
+58,Emi Tanaka,大阪,2025-03-23,366.30,"pays late, but pays"
+59,Farah Aziz,Tunis,2025-08-06,403.65,
+60,Ada Moreno,Lisbon,2025-01-17,441.00,
+61,"Ben ""Benny"" Okafor",Lagos,2025-06-28,478.35,"call back
+on Monday"
+62,Chloé Durand,Lyon,2025-11-11,515.70,"pays late, but pays"
+63,Dmitri Volkov,Riga,2025-04-22,553.05,
+64,Emi Tanaka,大阪,2025-09-05,590.40,
+65,Farah Aziz,Tunis,2025-02-16,627.75,"call back
+on Monday"
+66,Ada Moreno,Lisbon,2025-07-27,665.10,"pays late, but pays"
+67,"Ben ""Benny"" Okafor",Lagos,2025-12-10,702.45,
+68,Chloé Durand,Lyon,2025-05-21,739.80,
+69,Dmitri Volkov,Riga,2025-10-04,777.15,"call back
+on Monday"
+70,Emi Tanaka,大阪,2025-03-15,814.50,"pays late, but pays"
+71,Farah Aziz,Tunis,2025-08-26,851.85,
+72,Ada Moreno,Lisbon,2025-01-09,889.20,
+73,"Ben ""Benny"" Okafor",Lagos,2025-06-20,26.55,"call back
+on Monday"
+74,Chloé Durand,Lyon,2025-11-03,63.90,"pays late, but pays"
+75,Dmitri Volkov,Riga,2025-04-14,101.25,
+76,Emi Tanaka,大阪,2025-09-25,138.60,
+77,Farah Aziz,Tunis,2025-02-08,175.95,"call back
+on Monday"
+78,Ada Moreno,Lisbon,2025-07-19,213.30,"pays late, but pays"
+79,"Ben ""Benny"" Okafor",Lagos,2025-12-02,250.65,
+80,Chloé Durand,Lyon,2025-05-13,288.00,
+81,Dmitri Volkov,Riga,2025-10-24,325.35,"call back
+on Monday"
+82,Emi Tanaka,大阪,2025-03-07,362.70,"pays late, but pays"
+83,Farah Aziz,Tunis,2025-08-18,400.05,
+84,Ada Moreno,Lisbon,2025-01-01,437.40,
+85,"Ben ""Benny"" Okafor",Lagos,2025-06-12,474.75,"call back
+on Monday"
+86,Chloé Durand,Lyon,2025-11-23,512.10,"pays late, but pays"
+87,Dmitri Volkov,Riga,2025-04-06,549.45,
+88,Emi Tanaka,大阪,2025-09-17,586.80,
+89,Farah Aziz,Tunis,2025-02-28,624.15,"call back
+on Monday"
+90,Ada Moreno,Lisbon,2025-07-11,661.50,"pays late, but pays"
+91,"Ben ""Benny"" Okafor",Lagos,2025-12-22,698.85,
+92,Chloé Durand,Lyon,2025-05-05,736.20,
+93,Dmitri Volkov,Riga,2025-10-16,773.55,"call back
+on Monday"
+94,Emi Tanaka,大阪,2025-03-27,810.90,"pays late, but pays"
+95,Farah Aziz,Tunis,2025-08-10,848.25,
+96,Ada Moreno,Lisbon,2025-01-21,885.60,
+97,"Ben ""Benny"" Okafor",Lagos,2025-06-04,22.95,"call back
+on Monday"
+98,Chloé Durand,Lyon,2025-11-15,60.30,"pays late, but pays"
+99,Dmitri Volkov,Riga,2025-04-26,97.65,
+100,Emi Tanaka,大阪,2025-09-09,135.00,
+101,Farah Aziz,Tunis,2025-02-20,172.35,"call back
+on Monday"
+102,Ada Moreno,Lisbon,2025-07-03,209.70,"pays late, but pays"
+103,"Ben ""Benny"" Okafor",Lagos,2025-12-14,247.05,
+104,Chloé Durand,Lyon,2025-05-25,284.40,
+105,Dmitri Volkov,Riga,2025-10-08,321.75,"call back
+on Monday"
+106,Emi Tanaka,大阪,2025-03-19,359.10,"pays late, but pays"
+107,Farah Aziz,Tunis,2025-08-02,396.45,
+108,Ada Moreno,Lisbon,2025-01-13,433.80,
+109,"Ben ""Benny"" Okafor",Lagos,2025-06-24,471.15,"call back
+on Monday"
+110,Chloé Durand,Lyon,2025-11-07,508.50,"pays late, but pays"
+111,Dmitri Volkov,Riga,2025-04-18,545.85,
+112,Emi Tanaka,大阪,2025-09-01,583.20,
+113,Farah Aziz,Tunis,2025-02-12,620.55,"call back
+on Monday"
+114,Ada Moreno,Lisbon,2025-07-23,657.90,"pays late, but pays"
+115,"Ben ""Benny"" Okafor",Lagos,2025-12-06,695.25,
+116,Chloé Durand,Lyon,2025-05-17,732.60,
+117,Dmitri Volkov,Riga,2025-10-28,769.95,"call back
+on Monday"
+118,Emi Tanaka,大阪,2025-03-11,807.30,"pays late, but pays"
+119,Farah Aziz,Tunis,2025-08-22,844.65,
+120,Ada Moreno,Lisbon,2025-01-05,882.00,
+121,"Ben ""Benny"" Okafor",Lagos,2025-06-16,19.35,"call back
+on Monday"
+122,Chloé Durand,Lyon,2025-11-27,56.70,"pays late, but pays"
+123,Dmitri Volkov,Riga,2025-04-10,94.05,
+124,Emi Tanaka,大阪,2025-09-21,131.40,
+125,Farah Aziz,Tunis,2025-02-04,168.75,"call back
+on Monday"
+126,Ada Moreno,Lisbon,2025-07-15,206.10,"pays late, but pays"
+127,"Ben ""Benny"" Okafor",Lagos,2025-12-26,243.45,
+128,Chloé Durand,Lyon,2025-05-09,280.80,
+129,Dmitri Volkov,Riga,2025-10-20,318.15,"call back
+on Monday"
+130,Emi Tanaka,大阪,2025-03-03,355.50,"pays late, but pays"
+131,Farah Aziz,Tunis,2025-08-14,392.85,
+132,Ada Moreno,Lisbon,2025-01-25,430.20,
+133,"Ben ""Benny"" Okafor",Lagos,2025-06-08,467.55,"call back
+on Monday"
+134,Chloé Durand,Lyon,2025-11-19,504.90,"pays late, but pays"
+135,Dmitri Volkov,Riga,2025-04-02,542.25,
+136,Emi Tanaka,大阪,2025-09-13,579.60,
+137,Farah Aziz,Tunis,2025-02-24,616.95,"call back
+on Monday"
+138,Ada Moreno,Lisbon,2025-07-07,654.30,"pays late, but pays"
+139,"Ben ""Benny"" Okafor",Lagos,2025-12-18,691.65,
+140,Chloé Durand,Lyon,2025-05-01,729.00,
+141,Dmitri Volkov,Riga,2025-10-12,766.35,"call back
+on Monday"
+142,Emi Tanaka,大阪,2025-03-23,803.70,"pays late, but pays"
+143,Farah Aziz,Tunis,2025-08-06,841.05,
+144,Ada Moreno,Lisbon,2025-01-17,878.40,
+145,"Ben ""Benny"" Okafor",Lagos,2025-06-28,15.75,"call back
+on Monday"
+146,Chloé Durand,Lyon,2025-11-11,53.10,"pays late, but pays"
+147,Dmitri Volkov,Riga,2025-04-22,90.45,
+148,Emi Tanaka,大阪,2025-09-05,127.80,
+149,Farah Aziz,Tunis,2025-02-16,165.15,"call back
+on Monday"
+150,Ada Moreno,Lisbon,2025-07-27,202.50,"pays late, but pays"
+151,"Ben ""Benny"" Okafor",Lagos,2025-12-10,239.85,
+152,Chloé Durand,Lyon,2025-05-21,277.20,
+153,Dmitri Volkov,Riga,2025-10-04,314.55,"call back
+on Monday"
+154,Emi Tanaka,大阪,2025-03-15,351.90,"pays late, but pays"
+155,Farah Aziz,Tunis,2025-08-26,389.25,
+156,Ada Moreno,Lisbon,2025-01-09,426.60,
+157,"Ben ""Benny"" Okafor",Lagos,2025-06-20,463.95,"call back
+on Monday"
+158,Chloé Durand,Lyon,2025-11-03,501.30,"pays late, but pays"
+159,Dmitri Volkov,Riga,2025-04-14,538.65,
+160,Emi Tanaka,大阪,2025-09-25,576.00,
+161,Farah Aziz,Tunis,2025-02-08,613.35,"call back
+on Monday"
+162,Ada Moreno,Lisbon,2025-07-19,650.70,"pays late, but pays"
+163,"Ben ""Benny"" Okafor",Lagos,2025-12-02,688.05,
+164,Chloé Durand,Lyon,2025-05-13,725.40,
+165,Dmitri Volkov,Riga,2025-10-24,762.75,"call back
+on Monday"
+166,Emi Tanaka,大阪,2025-03-07,800.10,"pays late, but pays"
+167,Farah Aziz,Tunis,2025-08-18,837.45,
+168,Ada Moreno,Lisbon,2025-01-01,874.80,
+169,"Ben ""Benny"" Okafor",Lagos,2025-06-12,12.15,"call back
+on Monday"
+170,Chloé Durand,Lyon,2025-11-23,49.50,"pays late, but pays"
+171,Dmitri Volkov,Riga,2025-04-06,86.85,
+172,Emi Tanaka,大阪,2025-09-17,124.20,
+173,Farah Aziz,Tunis,2025-02-28,161.55,"call back
+on Monday"
+174,Ada Moreno,Lisbon,2025-07-11,198.90,"pays late, but pays"
+175,"Ben ""Benny"" Okafor",Lagos,2025-12-22,236.25,
+176,Chloé Durand,Lyon,2025-05-05,273.60,
+177,Dmitri Volkov,Riga,2025-10-16,310.95,"call back
+on Monday"
+178,Emi Tanaka,大阪,2025-03-27,348.30,"pays late, but pays"
+179,Farah Aziz,Tunis,2025-08-10,385.65,
+180,Ada Moreno,Lisbon,2025-01-21,423.00,
+181,"Ben ""Benny"" Okafor",Lagos,2025-06-04,460.35,"call back
+on Monday"
+182,Chloé Durand,Lyon,2025-11-15,497.70,"pays late, but pays"
+183,Dmitri Volkov,Riga,2025-04-26,535.05,
+184,Emi Tanaka,大阪,2025-09-09,572.40,
+185,Farah Aziz,Tunis,2025-02-20,609.75,"call back
+on Monday"
+186,Ada Moreno,Lisbon,2025-07-03,647.10,"pays late, but pays"
+187,"Ben ""Benny"" Okafor",Lagos,2025-12-14,684.45,
+188,Chloé Durand,Lyon,2025-05-25,721.80,
+189,Dmitri Volkov,Riga,2025-10-08,759.15,"call back
+on Monday"
+190,Emi Tanaka,大阪,2025-03-19,796.50,"pays late, but pays"
+191,Farah Aziz,Tunis,2025-08-02,833.85,
+192,Ada Moreno,Lisbon,2025-01-13,871.20,
+193,"Ben ""Benny"" Okafor",Lagos,2025-06-24,8.55,"call back
+on Monday"
+194,Chloé Durand,Lyon,2025-11-07,45.90,"pays late, but pays"
+195,Dmitri Volkov,Riga,2025-04-18,83.25,
+196,Emi Tanaka,大阪,2025-09-01,120.60,
+197,Farah Aziz,Tunis,2025-02-12,157.95,"call back
+on Monday"
+198,Ada Moreno,Lisbon,2025-07-23,195.30,"pays late, but pays"
+199,"Ben ""Benny"" Okafor",Lagos,2025-12-06,232.65,
+200,Chloé Durand,Lyon,2025-05-17,270.00,
+201,Dmitri Volkov,Riga,2025-10-28,307.35,"call back
+on Monday"
+202,Emi Tanaka,大阪,2025-03-11,344.70,"pays late, but pays"
+203,Farah Aziz,Tunis,2025-08-22,382.05,
+204,Ada Moreno,Lisbon,2025-01-05,419.40,
+205,"Ben ""Benny"" Okafor",Lagos,2025-06-16,456.75,"call back
+on Monday"
+206,Chloé Durand,Lyon,2025-11-27,494.10,"pays late, but pays"
+207,Dmitri Volkov,Riga,2025-04-10,531.45,
+208,Emi Tanaka,大阪,2025-09-21,568.80,
+209,Farah Aziz,Tunis,2025-02-04,606.15,"call back
+on Monday"
+210,Ada Moreno,Lisbon,2025-07-15,643.50,"pays late, but pays"
+211,"Ben ""Benny"" Okafor",Lagos,2025-12-26,680.85,
+212,Chloé Durand,Lyon,2025-05-09,718.20,
+213,Dmitri Volkov,Riga,2025-10-20,755.55,"call back
+on Monday"
+214,Emi Tanaka,大阪,2025-03-03,792.90,"pays late, but pays"
+215,Farah Aziz,Tunis,2025-08-14,830.25,
+216,Ada Moreno,Lisbon,2025-01-25,867.60,
+217,"Ben ""Benny"" Okafor",Lagos,2025-06-08,4.95,"call back
+on Monday"
+218,Chloé Durand,Lyon,2025-11-19,42.30,"pays late, but pays"
+219,Dmitri Volkov,Riga,2025-04-02,79.65,
+220,Emi Tanaka,大阪,2025-09-13,117.00,
+221,Farah Aziz,Tunis,2025-02-24,154.35,"call back
+on Monday"
+222,Ada Moreno,Lisbon,2025-07-07,191.70,"pays late, but pays"
+223,"Ben ""Benny"" Okafor",Lagos,2025-12-18,229.05,
+224,Chloé Durand,Lyon,2025-05-01,266.40,
+225,Dmitri Volkov,Riga,2025-10-12,303.75,"call back
+on Monday"
+226,Emi Tanaka,大阪,2025-03-23,341.10,"pays late, but pays"
+227,Farah Aziz,Tunis,2025-08-06,378.45,
+228,Ada Moreno,Lisbon,2025-01-17,415.80,
+229,"Ben ""Benny"" Okafor",Lagos,2025-06-28,453.15,"call back
+on Monday"
+230,Chloé Durand,Lyon,2025-11-11,490.50,"pays late, but pays"
+231,Dmitri Volkov,Riga,2025-04-22,527.85,
+232,Emi Tanaka,大阪,2025-09-05,565.20,
+233,Farah Aziz,Tunis,2025-02-16,602.55,"call back
+on Monday"
+234,Ada Moreno,Lisbon,2025-07-27,639.90,"pays late, but pays"
+235,"Ben ""Benny"" Okafor",Lagos,2025-12-10,677.25,
+236,Chloé Durand,Lyon,2025-05-21,714.60,
+237,Dmitri Volkov,Riga,2025-10-04,751.95,"call back
+on Monday"
+238,Emi Tanaka,大阪,2025-03-15,789.30,"pays late, but pays"
+239,Farah Aziz,Tunis,2025-08-26,826.65,
+240,Ada Moreno,Lisbon,2025-01-09,864.00,
+241,"Ben ""Benny"" Okafor",Lagos,2025-06-20,1.35,"call back
+on Monday"
+242,Chloé Durand,Lyon,2025-11-03,38.70,"pays late, but pays"
+243,Dmitri Volkov,Riga,2025-04-14,76.05,
+244,Emi Tanaka,大阪,2025-09-25,113.40,
+245,Farah Aziz,Tunis,2025-02-08,150.75,"call back
+on Monday"
+246,Ada Moreno,Lisbon,2025-07-19,188.10,"pays late, but pays"
+247,"Ben ""Benny"" Okafor",Lagos,2025-12-02,225.45,
+248,Chloé Durand,Lyon,2025-05-13,262.80,
+249,Dmitri Volkov,Riga,2025-10-24,300.15,"call back
+on Monday"
+250,Emi Tanaka,大阪,2025-03-07,337.50,"pays late, but pays"
+251,Farah Aziz,Tunis,2025-08-18,374.85,
+252,Ada Moreno,Lisbon,2025-01-01,412.20,
+253,"Ben ""Benny"" Okafor",Lagos,2025-06-12,449.55,"call back
+on Monday"
+254,Chloé Durand,Lyon,2025-11-23,486.90,"pays late, but pays"
+255,Dmitri Volkov,Riga,2025-04-06,524.25,
+256,Emi Tanaka,大阪,2025-09-17,561.60,
+257,Farah Aziz,Tunis,2025-02-28,598.95,"call back
+on Monday"
+258,Ada Moreno,Lisbon,2025-07-11,636.30,"pays late, but pays"
+259,"Ben ""Benny"" Okafor",Lagos,2025-12-22,673.65,
+260,Chloé Durand,Lyon,2025-05-05,711.00,
+261,Dmitri Volkov,Riga,2025-10-16,748.35,"call back
+on Monday"
+262,Emi Tanaka,大阪,2025-03-27,785.70,"pays late, but pays"
+263,Farah Aziz,Tunis,2025-08-10,823.05,
+264,Ada Moreno,Lisbon,2025-01-21,860.40,
+265,"Ben ""Benny"" Okafor",Lagos,2025-06-04,897.75,"call back
+on Monday"
+266,Chloé Durand,Lyon,2025-11-15,35.10,"pays late, but pays"
+267,Dmitri Volkov,Riga,2025-04-26,72.45,
+268,Emi Tanaka,大阪,2025-09-09,109.80,
+269,Farah Aziz,Tunis,2025-02-20,147.15,"call back
+on Monday"
+270,Ada Moreno,Lisbon,2025-07-03,184.50,"pays late, but pays"
+271,"Ben ""Benny"" Okafor",Lagos,2025-12-14,221.85,
+272,Chloé Durand,Lyon,2025-05-25,259.20,
+273,Dmitri Volkov,Riga,2025-10-08,296.55,"call back
+on Monday"
+274,Emi Tanaka,大阪,2025-03-19,333.90,"pays late, but pays"
+275,Farah Aziz,Tunis,2025-08-02,371.25,
+276,Ada Moreno,Lisbon,2025-01-13,408.60,
+277,"Ben ""Benny"" Okafor",Lagos,2025-06-24,445.95,"call back
+on Monday"
+278,Chloé Durand,Lyon,2025-11-07,483.30,"pays late, but pays"
+279,Dmitri Volkov,Riga,2025-04-18,520.65,
+280,Emi Tanaka,大阪,2025-09-01,558.00,
+281,Farah Aziz,Tunis,2025-02-12,595.35,"call back
+on Monday"
+282,Ada Moreno,Lisbon,2025-07-23,632.70,"pays late, but pays"
+283,"Ben ""Benny"" Okafor",Lagos,2025-12-06,670.05,
+284,Chloé Durand,Lyon,2025-05-17,707.40,
+285,Dmitri Volkov,Riga,2025-10-28,744.75,"call back
+on Monday"
+286,Emi Tanaka,大阪,2025-03-11,782.10,"pays late, but pays"
+287,Farah Aziz,Tunis,2025-08-22,819.45,
+288,Ada Moreno,Lisbon,2025-01-05,856.80,
+289,"Ben ""Benny"" Okafor",Lagos,2025-06-16,894.15,"call back
+on Monday"
+290,Chloé Durand,Lyon,2025-11-27,31.50,"pays late, but pays"
+291,Dmitri Volkov,Riga,2025-04-10,68.85,
+292,Emi Tanaka,大阪,2025-09-21,106.20,
+293,Farah Aziz,Tunis,2025-02-04,143.55,"call back
+on Monday"
+294,Ada Moreno,Lisbon,2025-07-15,180.90,"pays late, but pays"
+295,"Ben ""Benny"" Okafor",Lagos,2025-12-26,218.25,
+296,Chloé Durand,Lyon,2025-05-09,255.60,
+297,Dmitri Volkov,Riga,2025-10-20,292.95,"call back
+on Monday"
+298,Emi Tanaka,大阪,2025-03-03,330.30,"pays late, but pays"
+299,Farah Aziz,Tunis,2025-08-14,367.65,
+300,Ada Moreno,Lisbon,2025-01-25,405.00,
